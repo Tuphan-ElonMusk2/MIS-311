@@ -1,1 +1,2 @@
-# MIS-311
+Insight 1 (High Data Skewness & Dominance of Wetland Species): The dataset shows extreme right-skewness, with a large gap between the mean (6,747) and median (97) observations. The Great Egret (262,358) and Grey Heron (138,709) dominate the records, indicating that field observations heavily favor large, easily identifiable wetland birds in accessible habitats.
+Insight 2 (Significant Data Gaps in Rare or Elusive Species): Approximately 35.2% of all species (70 out of 199) have zero recorded observations, with 75 species showing no recent observation dates. This highlights critical monitoring gaps for rare, forest-dwelling, or localized species, underscoring the need for targeted conservation surveys across lesser-known habitats in India.
